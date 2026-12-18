@@ -1,16 +1,27 @@
-Eneba Marketplace
+<div align="center">
+
+# Eneba Marketplace
 
 A digital games and gift cards marketplace web application inspired by Eneba, built with React, TypeScript, and Go.
 
-Features
+![React](https://shields.io)
+![TypeScript](https://shields.io)
+![Tailwind CSS](https://shields.io)
+![Go](https://shields.io)
+![SQLite](https://shields.io)
+![Docker](https://shields.io)
 
-• Dynamic Homepage: Hero carousel, category navigation, best sellers, trending deals, and gift cards loaded from the backend API.
-• Store & Fuzzy Search: Filter by platform, region, category, and price range, sort results, and search with typo tolerance.
-• Product Pages & Multi-Seller Offers: Compare competing seller offers, ratings, stock availability, and cashback.
-• Cart, Authentication & Checkout: User registration/login, shopping cart, simulated checkout flow, digital key delivery, and order history.
+</div>
 
-Tech Stack
+## Features
 
-• Frontend: React 19, TypeScript, Vite, Tailwind CSS
-• Backend: Go (chi), SQLite
-• Deployment: Docker
+- Dynamic homepage with hero carousel, category navigation, best sellers, trending deals, and gift cards loaded from the backend API
+- Store catalog with platform, region, category, and price filters, sorting, and typo-tolerant search
+- Product pages with competing seller offers, ratings, stock availability, and cashback
+- User authentication, shopping cart, simulated checkout, digital key delivery, and order history
+
+## Tech Stack
+
+- Frontend: React 19, TypeScript, Vite, Tailwind CSS
+- Backend: Go (chi), SQLite
+- Deployment: Docker
