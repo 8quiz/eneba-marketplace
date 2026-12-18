@@ -4,7 +4,7 @@
 
 A digital games and gift cards marketplace web application inspired by Eneba, built with React, TypeScript, and Go.
 
-![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Go](https://img.shields.io/badge/Go-1.27-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![React](https://shields.io/badge/React-19.3-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://shields.io/badge/TypeScript-7.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://shields.io/badge/Tailwind_CSS-4.3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Go](https://shields.io/badge/Go-1.27-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![SQLite](https://shields.io/badge/SQLite-3-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Docker](https://shields.io/badge/Docker-latest-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
 
