@@ -1,0 +1,12 @@
+.git
+.claude
+reference
+agent-chat-log.md
+**/node_modules
+frontend/dist
+backend/bin
+backend/data
+**/*.db
+**/*.db-*
+**/.env
+**/.env.*

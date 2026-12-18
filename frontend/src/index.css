@@ -1,0 +1,84 @@
+@import "@fontsource/metropolis/400.css";
+@import "@fontsource/metropolis/500.css";
+@import "@fontsource/metropolis/600.css";
+@import "@fontsource/metropolis/700.css";
+@import "@fontsource/metropolis/800.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Metropolis", Arial, Helvetica, sans-serif;
+
+  --color-brand: #4618ac;
+  --color-brand-dark: #351183;
+  --color-brand-light: #5825cc;
+  --color-surface: #1f0a4d;
+  --color-surface-2: #2c0e6c;
+  --color-field: #3d1596;
+  --color-row: #311178;
+  --color-yellow: #fad318;
+  --color-yellow-hover: #f0a613;
+  --color-yellow-active: #d7930e;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: ease-in-out;
+  --color-muted: #b3aac9;
+  --color-soft: #dcd8e6;
+  --color-teal: #23c299;
+  --color-mint: #63e3c2;
+  --color-lime: #84e916;
+  --color-sale: #d32252;
+  --color-skeleton: #7a4edf;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply bg-brand font-sans text-white;
+    overflow-y: scroll;
+  }
+  body:has([data-auth-screen]) {
+    overflow-y: auto;
+  }
+  button {
+    cursor: pointer;
+  }
+  input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+}
+
+@layer utilities {
+  .container-eneba {
+    @apply mx-auto w-full max-w-[1240px] px-5;
+  }
+  .container-wide {
+    @apply mx-auto w-full max-w-[1400px] px-5;
+  }
+  .container-checkout {
+    @apply mx-auto w-full max-w-[1050px] px-5;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
