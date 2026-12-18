@@ -4,12 +4,14 @@
 
 A digital games and gift cards marketplace web application inspired by Eneba, built with React, TypeScript, and Go.
 
-![React](https://shields.io)
-![TypeScript](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Go](https://shields.io)
-![SQLite](https://shields.io)
-![Docker](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="Tailwind CSS" />
+  <img src="https://shields.io" alt="Go" />
+  <img src="https://shields.io" alt="SQLite" />
+  <img src="https://shields.io" alt="Docker" />
+</p>
 
 </div>
 
